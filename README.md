@@ -2,7 +2,7 @@
 ## Understanding and Improving VLM Reliability at Inference Time
 
 **Fabliha Afaf Sarwar**  
-Department of Computer Science  
+School of Computing
 University of Wyoming, USA
 
 Research project | December 2026
