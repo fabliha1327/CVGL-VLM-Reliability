@@ -1,3 +1,4 @@
+import argparse
 import os
 from pathlib import Path
 
@@ -11,16 +12,26 @@ from sklearn.metrics import (
     average_precision_score
 )
 
+parser = argparse.ArgumentParser()
+
+parser.add_argument(
+    "--scope",
+    choices=["validation", "all_test"],
+    default="validation"
+)
+
+args = parser.parse_args()
+
 ROOT = Path(os.environ["CVGL_ROOT"])
 
 SOURCE = (
     ROOT / "results/vlm/analysis"
-    / "order_robustness/validation"
+    / "order_robustness" / args.scope
 )
 
 OUTPUT = (
     ROOT / "results/vlm/analysis"
-    / "selective_inference/validation"
+    / "selective_inference" / args.scope
 )
 
 OUTPUT.mkdir(parents=True, exist_ok=True)
@@ -47,7 +58,9 @@ for name in CONFIGS:
 reference = frames["qwen_finetuned"]
 ids = reference.index
 
-assert len(ids) == 208
+assert len(ids) == (
+    208 if args.scope == "validation" else 1457
+)
 
 for name in CONFIGS:
 
@@ -102,7 +115,9 @@ primary_correct = (
     (primary >= 0.5).astype(int) == target
 )
 
-assert primary_correct.sum() == 204
+assert primary_correct.sum() == (
+    204 if args.scope == "validation" else 1394
+)
 
 adapted = [
     "qwen_finetuned",
@@ -113,7 +128,8 @@ results = []
 
 per_example = pd.DataFrame({
     "example_id": ids,
-    "label": labels
+    "label": labels,
+    "city": reference["city"].to_numpy()
 })
 
 
@@ -218,6 +234,14 @@ def evaluate(name, p, latency, passes):
     }
 
     results.append(result)
+
+    per_example[f"{name}_latency_ms"] = (
+        1000 * np.broadcast_to(latency, p.shape)
+    )
+
+    per_example[f"{name}_passes"] = (
+        np.broadcast_to(passes, p.shape)
+    )
 
     per_example[f"{name}_p_A"] = p
     per_example[f"{name}_correct"] = correct.astype(int)

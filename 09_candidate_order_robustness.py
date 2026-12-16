@@ -40,7 +40,7 @@ parser = argparse.ArgumentParser()
 
 parser.add_argument(
     "--scope",
-    choices=["validation", "common_failures"],
+    choices=["validation", "common_failures", "all_test"],
     default="validation"
 )
 
@@ -90,6 +90,30 @@ def load_examples():
         )
 
         assert len(rows) == 208
+
+        return rows
+
+    if args.scope == "all_test":
+
+        rows = []
+
+        for split in [
+            "sydney_test",
+            "singapore_test",
+            "captown_test"
+        ]:
+
+            rows.extend(
+                read_jsonl(
+                    MANIFESTS / f"{split}.jsonl"
+                )
+            )
+
+        assert len(rows) == 1457
+
+        assert len({
+            row["example_id"] for row in rows
+        }) == 1457
 
         return rows
 
