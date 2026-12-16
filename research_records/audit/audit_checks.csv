@@ -1,0 +1,392 @@
+check,status,detail
+sydney metadata rows,PASS,3940
+singapore metadata rows,PASS,5564
+captown metadata rows,PASS,10586
+train size,PASS,2000
+train hash,PASS,a041da075e024a33a2b4576d17ef13a0fd33a1ad175a99718dbc1b812ad5c2da (recorded now; no historic hash)
+train label counts,PASS,"{'A': 1000, 'B': 1000}"
+train negative counts,PASS,"{'distant': 1001, 'nearby': 999}"
+train city,PASS,{'sydney'}
+train physical labels,PASS,[]
+train distance recomputation (1 m tolerance),PASS,"{'max_abs_m': 0.004999715304620622, 'examples': []}"
+train negative categories,PASS,[]
+train image files exist,PASS,[]
+train unique query locations,PASS,2000
+validation size,PASS,208
+validation hash,PASS,874eb7431c4e6ff7cb62f785fee58054a1e552ff724c0d9756c898dc16e83a85
+validation label counts,PASS,"{'B': 104, 'A': 104}"
+validation negative counts,PASS,"{'distant': 108, 'nearby': 100}"
+validation city,PASS,{'sydney'}
+validation physical labels,PASS,[]
+validation distance recomputation (1 m tolerance),PASS,"{'max_abs_m': 0.004952532854304081, 'examples': []}"
+validation negative categories,PASS,[]
+validation image files exist,PASS,[]
+validation unique query locations,PASS,208
+sydney_test size,PASS,457
+sydney_test hash,PASS,129809446b697016a9de6497312032085c3f30bc1f97a013a2b8ec36c99c2b1f
+sydney_test label counts,PASS,"{'A': 229, 'B': 228}"
+sydney_test negative counts,PASS,"{'distant': 247, 'nearby': 210}"
+sydney_test city,PASS,{'sydney'}
+sydney_test physical labels,PASS,[]
+sydney_test distance recomputation (1 m tolerance),PASS,"{'max_abs_m': 0.004986711748415473, 'examples': []}"
+sydney_test negative categories,PASS,[]
+sydney_test image files exist,PASS,[]
+sydney_test unique query locations,PASS,457
+singapore_test size,PASS,500
+singapore_test hash,PASS,272eaad19b675ac604de8df3f8e73a9eac9d8451398ae0cc8e05440919143755
+singapore_test label counts,PASS,"{'A': 250, 'B': 250}"
+singapore_test negative counts,PASS,"{'distant': 251, 'nearby': 249}"
+singapore_test city,PASS,{'singapore'}
+singapore_test physical labels,PASS,[]
+singapore_test distance recomputation (1 m tolerance),PASS,"{'max_abs_m': 0.004996868866328441, 'examples': []}"
+singapore_test negative categories,PASS,[]
+singapore_test image files exist,PASS,[]
+singapore_test unique query locations,PASS,500
+captown_test size,PASS,500
+captown_test hash,PASS,c7bc061c77f0ab0d0ffb63e1db724c85dd895de9cb831e1f8a2b3dff256d9b10
+captown_test label counts,PASS,"{'A': 250, 'B': 250}"
+captown_test negative counts,PASS,"{'distant': 250, 'nearby': 250}"
+captown_test city,PASS,{'captown'}
+captown_test physical labels,PASS,[]
+captown_test distance recomputation (1 m tolerance),PASS,"{'max_abs_m': 0.004999000276029619, 'examples': []}"
+captown_test negative categories,PASS,[]
+captown_test image files exist,PASS,[]
+captown_test unique query locations,PASS,500
+train/validation ID disjointness,PASS,
+train/validation physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+train/validation exact path disjointness,PASS,0
+train/sydney_test ID disjointness,PASS,
+train/sydney_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+train/sydney_test exact path disjointness,PASS,0
+train/singapore_test ID disjointness,PASS,
+train/singapore_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+train/singapore_test exact path disjointness,PASS,0
+train/captown_test ID disjointness,PASS,
+train/captown_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+train/captown_test exact path disjointness,PASS,0
+validation/sydney_test ID disjointness,PASS,
+validation/sydney_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+validation/sydney_test exact path disjointness,PASS,0
+validation/singapore_test ID disjointness,PASS,
+validation/singapore_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+validation/singapore_test exact path disjointness,PASS,0
+validation/captown_test ID disjointness,PASS,
+validation/captown_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+validation/captown_test exact path disjointness,PASS,0
+sydney_test/singapore_test ID disjointness,PASS,
+sydney_test/singapore_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+sydney_test/singapore_test exact path disjointness,PASS,0
+sydney_test/captown_test ID disjointness,PASS,
+sydney_test/captown_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+sydney_test/captown_test exact path disjointness,PASS,0
+singapore_test/captown_test ID disjointness,PASS,
+singapore_test/captown_test physical location disjointness,PASS,"{'overlap': 0, 'examples': []}"
+singapore_test/captown_test exact path disjointness,PASS,0
+shared failure IDs within all test,PASS,28
+shared failure count,PASS,28
+validation/qwen_pretrained ID set,PASS,208/208
+validation/qwen_pretrained fields available,PASS,[]
+validation/qwen_pretrained label,PASS,0 mismatches
+validation/qwen_pretrained city,PASS,0 mismatches
+validation/qwen_pretrained ground,PASS,0 mismatches
+validation/qwen_pretrained candidate_a,PASS,0 mismatches
+validation/qwen_pretrained candidate_b,PASS,0 mismatches
+validation/qwen_pretrained probability range,PASS,
+validation/qwen_pretrained correct count,PASS,187
+validation/qwen_pretrained stored correctness,PASS,
+validation/qwen_pretrained/validation E04/E05 ID set,PASS,208/208
+validation/qwen_pretrained/validation E04/E05 fields available,PASS,[]
+validation/qwen_pretrained/validation E04/E05 label,PASS,0 mismatches
+validation/qwen_pretrained/validation E04/E05 city,PASS,0 mismatches
+validation/qwen_pretrained/validation E04/E05 ground,PASS,0 mismatches
+validation/qwen_pretrained/validation E04/E05 candidate_a,PASS,0 mismatches
+validation/qwen_pretrained/validation E04/E05 candidate_b,PASS,0 mismatches
+validation/qwen_pretrained/validation rowwise correctness,PASS,
+validation/qwen_finetuned ID set,PASS,208/208
+validation/qwen_finetuned fields available,PASS,[]
+validation/qwen_finetuned label,PASS,0 mismatches
+validation/qwen_finetuned city,PASS,0 mismatches
+validation/qwen_finetuned ground,PASS,0 mismatches
+validation/qwen_finetuned candidate_a,PASS,0 mismatches
+validation/qwen_finetuned candidate_b,PASS,0 mismatches
+validation/qwen_finetuned probability range,PASS,
+validation/qwen_finetuned correct count,PASS,204
+validation/qwen_finetuned stored correctness,PASS,
+validation/qwen_finetuned/validation E04/E05 ID set,PASS,208/208
+validation/qwen_finetuned/validation E04/E05 fields available,PASS,[]
+validation/qwen_finetuned/validation E04/E05 label,PASS,0 mismatches
+validation/qwen_finetuned/validation E04/E05 city,PASS,0 mismatches
+validation/qwen_finetuned/validation E04/E05 ground,PASS,0 mismatches
+validation/qwen_finetuned/validation E04/E05 candidate_a,PASS,0 mismatches
+validation/qwen_finetuned/validation E04/E05 candidate_b,PASS,0 mismatches
+validation/qwen_finetuned/validation rowwise correctness,PASS,
+validation/gemma_pretrained ID set,PASS,208/208
+validation/gemma_pretrained fields available,PASS,[]
+validation/gemma_pretrained label,PASS,0 mismatches
+validation/gemma_pretrained city,PASS,0 mismatches
+validation/gemma_pretrained ground,PASS,0 mismatches
+validation/gemma_pretrained candidate_a,PASS,0 mismatches
+validation/gemma_pretrained candidate_b,PASS,0 mismatches
+validation/gemma_pretrained probability range,PASS,
+validation/gemma_pretrained correct count,PASS,165
+validation/gemma_pretrained stored correctness,PASS,
+validation/gemma_pretrained/validation E04/E05 ID set,PASS,208/208
+validation/gemma_pretrained/validation E04/E05 fields available,PASS,[]
+validation/gemma_pretrained/validation E04/E05 label,PASS,0 mismatches
+validation/gemma_pretrained/validation E04/E05 city,PASS,0 mismatches
+validation/gemma_pretrained/validation E04/E05 ground,PASS,0 mismatches
+validation/gemma_pretrained/validation E04/E05 candidate_a,PASS,0 mismatches
+validation/gemma_pretrained/validation E04/E05 candidate_b,PASS,0 mismatches
+validation/gemma_pretrained/validation rowwise correctness,PASS,
+validation/gemma_finetuned ID set,PASS,208/208
+validation/gemma_finetuned fields available,PASS,[]
+validation/gemma_finetuned label,PASS,0 mismatches
+validation/gemma_finetuned city,PASS,0 mismatches
+validation/gemma_finetuned ground,PASS,0 mismatches
+validation/gemma_finetuned candidate_a,PASS,0 mismatches
+validation/gemma_finetuned candidate_b,PASS,0 mismatches
+validation/gemma_finetuned probability range,PASS,
+validation/gemma_finetuned correct count,PASS,197
+validation/gemma_finetuned stored correctness,PASS,
+validation/gemma_finetuned/validation E04/E05 ID set,PASS,208/208
+validation/gemma_finetuned/validation E04/E05 fields available,PASS,[]
+validation/gemma_finetuned/validation E04/E05 label,PASS,0 mismatches
+validation/gemma_finetuned/validation E04/E05 city,PASS,0 mismatches
+validation/gemma_finetuned/validation E04/E05 ground,PASS,0 mismatches
+validation/gemma_finetuned/validation E04/E05 candidate_a,PASS,0 mismatches
+validation/gemma_finetuned/validation E04/E05 candidate_b,PASS,0 mismatches
+validation/gemma_finetuned/validation rowwise correctness,PASS,
+validation policies ID set,PASS,208/208
+validation policies fields available,PASS,[]
+validation policies label,PASS,0 mismatches
+validation policy qwen_pretrained_original_p_A matches order cache,PASS,
+validation policy qwen_pretrained_symmetric_p_A matches order cache,PASS,
+validation policy qwen_finetuned_original_p_A matches order cache,PASS,
+validation policy qwen_finetuned_symmetric_p_A matches order cache,PASS,
+validation policy gemma_pretrained_original_p_A matches order cache,PASS,
+validation policy gemma_pretrained_symmetric_p_A matches order cache,PASS,
+validation policy gemma_finetuned_original_p_A matches order cache,PASS,
+validation policy gemma_finetuned_symmetric_p_A matches order cache,PASS,
+validation qwen_finetuned_original accuracy,PASS,204
+validation gate_0.99_adapted_symmetric_fusion accuracy,PASS,205
+validation gate_0.99_all_checkpoint_symmetric_fusion accuracy,PASS,202
+all_test/qwen_pretrained ID set,PASS,1457/1457
+all_test/qwen_pretrained fields available,PASS,[]
+all_test/qwen_pretrained label,PASS,0 mismatches
+all_test/qwen_pretrained city,PASS,0 mismatches
+all_test/qwen_pretrained ground,PASS,0 mismatches
+all_test/qwen_pretrained candidate_a,PASS,0 mismatches
+all_test/qwen_pretrained candidate_b,PASS,0 mismatches
+all_test/qwen_pretrained probability range,PASS,
+all_test/qwen_pretrained correct count,PASS,1319
+all_test/qwen_pretrained stored correctness,PASS,
+all_test/qwen_pretrained/sydney_test E04/E05 ID set,PASS,457/457
+all_test/qwen_pretrained/sydney_test E04/E05 fields available,PASS,[]
+all_test/qwen_pretrained/sydney_test E04/E05 label,PASS,0 mismatches
+all_test/qwen_pretrained/sydney_test E04/E05 city,PASS,0 mismatches
+all_test/qwen_pretrained/sydney_test E04/E05 ground,PASS,0 mismatches
+all_test/qwen_pretrained/sydney_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/qwen_pretrained/sydney_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/qwen_pretrained/sydney_test rowwise correctness,PASS,
+all_test/qwen_pretrained/singapore_test E04/E05 ID set,PASS,500/500
+all_test/qwen_pretrained/singapore_test E04/E05 fields available,PASS,[]
+all_test/qwen_pretrained/singapore_test E04/E05 label,PASS,0 mismatches
+all_test/qwen_pretrained/singapore_test E04/E05 city,PASS,0 mismatches
+all_test/qwen_pretrained/singapore_test E04/E05 ground,PASS,0 mismatches
+all_test/qwen_pretrained/singapore_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/qwen_pretrained/singapore_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/qwen_pretrained/singapore_test rowwise correctness,PASS,
+all_test/qwen_pretrained/captown_test E04/E05 ID set,PASS,500/500
+all_test/qwen_pretrained/captown_test E04/E05 fields available,PASS,[]
+all_test/qwen_pretrained/captown_test E04/E05 label,PASS,0 mismatches
+all_test/qwen_pretrained/captown_test E04/E05 city,PASS,0 mismatches
+all_test/qwen_pretrained/captown_test E04/E05 ground,PASS,0 mismatches
+all_test/qwen_pretrained/captown_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/qwen_pretrained/captown_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/qwen_pretrained/captown_test rowwise correctness,PASS,
+all_test/qwen_finetuned ID set,PASS,1457/1457
+all_test/qwen_finetuned fields available,PASS,[]
+all_test/qwen_finetuned label,PASS,0 mismatches
+all_test/qwen_finetuned city,PASS,0 mismatches
+all_test/qwen_finetuned ground,PASS,0 mismatches
+all_test/qwen_finetuned candidate_a,PASS,0 mismatches
+all_test/qwen_finetuned candidate_b,PASS,0 mismatches
+all_test/qwen_finetuned probability range,PASS,
+all_test/qwen_finetuned correct count,PASS,1394
+all_test/qwen_finetuned stored correctness,PASS,
+all_test/qwen_finetuned/sydney_test E04/E05 ID set,PASS,457/457
+all_test/qwen_finetuned/sydney_test E04/E05 fields available,PASS,[]
+all_test/qwen_finetuned/sydney_test E04/E05 label,PASS,0 mismatches
+all_test/qwen_finetuned/sydney_test E04/E05 city,PASS,0 mismatches
+all_test/qwen_finetuned/sydney_test E04/E05 ground,PASS,0 mismatches
+all_test/qwen_finetuned/sydney_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/qwen_finetuned/sydney_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/qwen_finetuned/sydney_test rowwise correctness,PASS,
+all_test/qwen_finetuned/singapore_test E04/E05 ID set,PASS,500/500
+all_test/qwen_finetuned/singapore_test E04/E05 fields available,PASS,[]
+all_test/qwen_finetuned/singapore_test E04/E05 label,PASS,0 mismatches
+all_test/qwen_finetuned/singapore_test E04/E05 city,PASS,0 mismatches
+all_test/qwen_finetuned/singapore_test E04/E05 ground,PASS,0 mismatches
+all_test/qwen_finetuned/singapore_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/qwen_finetuned/singapore_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/qwen_finetuned/singapore_test rowwise correctness,PASS,
+all_test/qwen_finetuned/captown_test E04/E05 ID set,PASS,500/500
+all_test/qwen_finetuned/captown_test E04/E05 fields available,PASS,[]
+all_test/qwen_finetuned/captown_test E04/E05 label,PASS,0 mismatches
+all_test/qwen_finetuned/captown_test E04/E05 city,PASS,0 mismatches
+all_test/qwen_finetuned/captown_test E04/E05 ground,PASS,0 mismatches
+all_test/qwen_finetuned/captown_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/qwen_finetuned/captown_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/qwen_finetuned/captown_test rowwise correctness,PASS,
+all_test/gemma_pretrained ID set,PASS,1457/1457
+all_test/gemma_pretrained fields available,PASS,[]
+all_test/gemma_pretrained label,PASS,0 mismatches
+all_test/gemma_pretrained city,PASS,0 mismatches
+all_test/gemma_pretrained ground,PASS,0 mismatches
+all_test/gemma_pretrained candidate_a,PASS,0 mismatches
+all_test/gemma_pretrained candidate_b,PASS,0 mismatches
+all_test/gemma_pretrained probability range,PASS,
+all_test/gemma_pretrained correct count,PASS,1151
+all_test/gemma_pretrained stored correctness,PASS,
+all_test/gemma_pretrained/sydney_test E04/E05 ID set,PASS,457/457
+all_test/gemma_pretrained/sydney_test E04/E05 fields available,PASS,[]
+all_test/gemma_pretrained/sydney_test E04/E05 label,PASS,0 mismatches
+all_test/gemma_pretrained/sydney_test E04/E05 city,PASS,0 mismatches
+all_test/gemma_pretrained/sydney_test E04/E05 ground,PASS,0 mismatches
+all_test/gemma_pretrained/sydney_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/gemma_pretrained/sydney_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/gemma_pretrained/sydney_test rowwise correctness,PASS,
+all_test/gemma_pretrained/singapore_test E04/E05 ID set,PASS,500/500
+all_test/gemma_pretrained/singapore_test E04/E05 fields available,PASS,[]
+all_test/gemma_pretrained/singapore_test E04/E05 label,PASS,0 mismatches
+all_test/gemma_pretrained/singapore_test E04/E05 city,PASS,0 mismatches
+all_test/gemma_pretrained/singapore_test E04/E05 ground,PASS,0 mismatches
+all_test/gemma_pretrained/singapore_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/gemma_pretrained/singapore_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/gemma_pretrained/singapore_test rowwise correctness,PASS,
+all_test/gemma_pretrained/captown_test E04/E05 ID set,PASS,500/500
+all_test/gemma_pretrained/captown_test E04/E05 fields available,PASS,[]
+all_test/gemma_pretrained/captown_test E04/E05 label,PASS,0 mismatches
+all_test/gemma_pretrained/captown_test E04/E05 city,PASS,0 mismatches
+all_test/gemma_pretrained/captown_test E04/E05 ground,PASS,0 mismatches
+all_test/gemma_pretrained/captown_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/gemma_pretrained/captown_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/gemma_pretrained/captown_test rowwise correctness,PASS,
+all_test/gemma_finetuned ID set,PASS,1457/1457
+all_test/gemma_finetuned fields available,PASS,[]
+all_test/gemma_finetuned label,PASS,0 mismatches
+all_test/gemma_finetuned city,PASS,0 mismatches
+all_test/gemma_finetuned ground,PASS,0 mismatches
+all_test/gemma_finetuned candidate_a,PASS,0 mismatches
+all_test/gemma_finetuned candidate_b,PASS,0 mismatches
+all_test/gemma_finetuned probability range,PASS,
+all_test/gemma_finetuned correct count,PASS,1373
+all_test/gemma_finetuned stored correctness,PASS,
+all_test/gemma_finetuned/sydney_test E04/E05 ID set,PASS,457/457
+all_test/gemma_finetuned/sydney_test E04/E05 fields available,PASS,[]
+all_test/gemma_finetuned/sydney_test E04/E05 label,PASS,0 mismatches
+all_test/gemma_finetuned/sydney_test E04/E05 city,PASS,0 mismatches
+all_test/gemma_finetuned/sydney_test E04/E05 ground,PASS,0 mismatches
+all_test/gemma_finetuned/sydney_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/gemma_finetuned/sydney_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/gemma_finetuned/sydney_test rowwise correctness,PASS,
+all_test/gemma_finetuned/singapore_test E04/E05 ID set,PASS,500/500
+all_test/gemma_finetuned/singapore_test E04/E05 fields available,PASS,[]
+all_test/gemma_finetuned/singapore_test E04/E05 label,PASS,0 mismatches
+all_test/gemma_finetuned/singapore_test E04/E05 city,PASS,0 mismatches
+all_test/gemma_finetuned/singapore_test E04/E05 ground,PASS,0 mismatches
+all_test/gemma_finetuned/singapore_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/gemma_finetuned/singapore_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/gemma_finetuned/singapore_test rowwise correctness,PASS,
+all_test/gemma_finetuned/captown_test E04/E05 ID set,PASS,500/500
+all_test/gemma_finetuned/captown_test E04/E05 fields available,PASS,[]
+all_test/gemma_finetuned/captown_test E04/E05 label,PASS,0 mismatches
+all_test/gemma_finetuned/captown_test E04/E05 city,PASS,0 mismatches
+all_test/gemma_finetuned/captown_test E04/E05 ground,PASS,0 mismatches
+all_test/gemma_finetuned/captown_test E04/E05 candidate_a,PASS,0 mismatches
+all_test/gemma_finetuned/captown_test E04/E05 candidate_b,PASS,0 mismatches
+all_test/gemma_finetuned/captown_test rowwise correctness,PASS,
+all_test policies ID set,PASS,1457/1457
+all_test policies fields available,PASS,[]
+all_test policies label,PASS,0 mismatches
+all_test policy qwen_pretrained_original_p_A matches order cache,PASS,
+all_test policy qwen_pretrained_symmetric_p_A matches order cache,PASS,
+all_test policy qwen_finetuned_original_p_A matches order cache,PASS,
+all_test policy qwen_finetuned_symmetric_p_A matches order cache,PASS,
+all_test policy gemma_pretrained_original_p_A matches order cache,PASS,
+all_test policy gemma_pretrained_symmetric_p_A matches order cache,PASS,
+all_test policy gemma_finetuned_original_p_A matches order cache,PASS,
+all_test policy gemma_finetuned_symmetric_p_A matches order cache,PASS,
+all_test qwen_finetuned_original accuracy,PASS,1394
+all_test gate_0.99_adapted_symmetric_fusion accuracy,PASS,1404
+all_test gate_0.99_all_checkpoint_symmetric_fusion accuracy,PASS,1408
+E11 analysis input ID set,PASS,1457/1457
+E11 analysis input fields available,PASS,[]
+E11 analysis input label,PASS,0 mismatches
+E11 analysis input city,PASS,0 mismatches
+E11 analysis input ground,PASS,0 mismatches
+E11 qwen_pretrained_original_p_A matches E10,PASS,
+E11 qwen_pretrained_symmetric_p_A matches E10,PASS,
+E11 qwen_finetuned_original_p_A matches E10,PASS,
+E11 qwen_finetuned_symmetric_p_A matches E10,PASS,
+E11 gemma_pretrained_original_p_A matches E10,PASS,
+E11 gemma_pretrained_symmetric_p_A matches E10,PASS,
+E11 gemma_finetuned_original_p_A matches E10,PASS,
+E11 gemma_finetuned_symmetric_p_A matches E10,PASS,
+E11 adapted_original_fusion_p_A matches E10,PASS,
+E11 adapted_symmetric_fusion_p_A matches E10,PASS,
+E11 all_checkpoint_original_fusion_p_A matches E10,PASS,
+E11 all_checkpoint_symmetric_fusion_p_A matches E10,PASS,
+E11 gate_0.9_qwen_symmetric_p_A matches E10,PASS,
+E11 gate_0.9_adapted_symmetric_fusion_p_A matches E10,PASS,
+E11 gate_0.9_all_checkpoint_symmetric_fusion_p_A matches E10,PASS,
+E11 gate_0.95_qwen_symmetric_p_A matches E10,PASS,
+E11 gate_0.95_adapted_symmetric_fusion_p_A matches E10,PASS,
+E11 gate_0.95_all_checkpoint_symmetric_fusion_p_A matches E10,PASS,
+E11 gate_0.99_qwen_symmetric_p_A matches E10,PASS,
+E11 gate_0.99_adapted_symmetric_fusion_p_A matches E10,PASS,
+E11 gate_0.99_all_checkpoint_symmetric_fusion_p_A matches E10,PASS,
+E11 qwen_pretrained instability matches E09,PASS,
+E11 qwen_finetuned instability matches E09,PASS,
+E11 gemma_pretrained instability matches E09,PASS,
+E11 gemma_finetuned instability matches E09,PASS,
+common_failures/qwen_pretrained ID set,PASS,28/28
+common_failures/qwen_pretrained fields available,PASS,[]
+common_failures/qwen_pretrained label,PASS,0 mismatches
+common_failures/qwen_pretrained city,PASS,0 mismatches
+common_failures/qwen_pretrained ground,PASS,0 mismatches
+common_failures/qwen_pretrained candidate_a,PASS,0 mismatches
+common_failures/qwen_pretrained candidate_b,PASS,0 mismatches
+common_failures/qwen_pretrained probability range,PASS,
+common_failures/qwen_pretrained correct count,PASS,10
+common_failures/qwen_pretrained stored correctness,PASS,
+common_failures/qwen_finetuned ID set,PASS,28/28
+common_failures/qwen_finetuned fields available,PASS,[]
+common_failures/qwen_finetuned label,PASS,0 mismatches
+common_failures/qwen_finetuned city,PASS,0 mismatches
+common_failures/qwen_finetuned ground,PASS,0 mismatches
+common_failures/qwen_finetuned candidate_a,PASS,0 mismatches
+common_failures/qwen_finetuned candidate_b,PASS,0 mismatches
+common_failures/qwen_finetuned probability range,PASS,
+common_failures/qwen_finetuned correct count,PASS,0
+common_failures/qwen_finetuned stored correctness,PASS,
+common_failures/gemma_pretrained ID set,PASS,28/28
+common_failures/gemma_pretrained fields available,PASS,[]
+common_failures/gemma_pretrained label,PASS,0 mismatches
+common_failures/gemma_pretrained city,PASS,0 mismatches
+common_failures/gemma_pretrained ground,PASS,0 mismatches
+common_failures/gemma_pretrained candidate_a,PASS,0 mismatches
+common_failures/gemma_pretrained candidate_b,PASS,0 mismatches
+common_failures/gemma_pretrained probability range,PASS,
+common_failures/gemma_pretrained correct count,PASS,12
+common_failures/gemma_pretrained stored correctness,PASS,
+common_failures/gemma_finetuned ID set,PASS,28/28
+common_failures/gemma_finetuned fields available,PASS,[]
+common_failures/gemma_finetuned label,PASS,0 mismatches
+common_failures/gemma_finetuned city,PASS,0 mismatches
+common_failures/gemma_finetuned ground,PASS,0 mismatches
+common_failures/gemma_finetuned candidate_a,PASS,0 mismatches
+common_failures/gemma_finetuned candidate_b,PASS,0 mismatches
+common_failures/gemma_finetuned probability range,PASS,
+common_failures/gemma_finetuned correct count,PASS,0
+common_failures/gemma_finetuned stored correctness,PASS,

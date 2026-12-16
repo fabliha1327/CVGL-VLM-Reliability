@@ -1,0 +1,10 @@
+{
+  "checks": 391,
+  "failed": [],
+  "status": "PASS",
+  "notes": [
+    "Path/location checks are not perceptual duplicate checks.",
+    "Nearest geographic distances do not by themselves prove the split boundary construction.",
+    "Metric diagnostics do not overwrite historical outputs."
+  ]
+}
